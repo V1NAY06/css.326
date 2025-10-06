@@ -1,0 +1,35 @@
+body{
+    background-color:aqua;
+}
+table,th,td{
+    border: 2px solid rgb(64, 120, 8);
+    border-collapse: collapse;
+    border-collapse: separate;
+    border-spacing: 3px;
+
+
+}
+tr:nth-child(even)
+{
+   color:rgb(15, 226, 36);   
+   background-color:rosybrown(232, 196, 196);
+}
+  /*border-color: dashed;
+   border-color:bisque;*/
+tr:hover
+{
+    color:black;
+    background-color: rgb(51, 26, 241);
+}
+td:hover{
+    color:rgb(195, 222, 25);
+    background-color: rgb(212, 222, 10);
+}
+
+li{
+    list-style:none;
+    display:inline;
+}
+
+
+

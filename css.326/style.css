@@ -1,0 +1,43 @@
+h1{
+    color:aqua(160, 5, 83);
+    text-align: center;
+    text-decoration: underline;
+    background-color: rgb(20, 20, 214);
+}
+/* id selector */
+#header1
+{
+    background-color:aliceblue;
+    height:50px;
+    width:100%;
+}
+    /* Class select colortor */
+.box{
+    background-color:rgb(78, 134, 43);
+    padding:20px;
+    margin: 10px;
+}
+#header2 {
+    background-color: rgb(21, 113, 194);
+    height: 50px;
+    width: 100%;
+}
+
+.body 
+{
+    background-color: rgb(235, 133, 15);
+    padding: 20px;
+    margin: 10px;
+}
+
+#footor{
+    background-color:blueviolet;
+    height:50px;
+    width:100%;
+}
+/*
+
+*/li{
+    list-style: none;
+    font-display: ;
+}
